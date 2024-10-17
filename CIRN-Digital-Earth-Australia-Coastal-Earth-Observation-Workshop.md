@@ -6,7 +6,9 @@ We will be using the [Digital Earth Australia Sandbox](https://knowledge.dea.ga.
 https://knowledge.dea.ga.gov.au/guides/setup/Sandbox/sandbox/#register
 
 > [!IMPORTANT]
-> Once you have registed, **email <a href="mailto:Robbi.BishopTaylor@ga.gov.au">Robbi.BishopTaylor@ga.gov.au</a> if you would like to be granted access to larger 120 gb RAM, 16 CPUs resources during the workshop!** (note that this access is temporary, and you wil be reverted to a smaller resources 6 weeks after the completion of the workshop)
+> Once you have registered, **email <a href="mailto:Robbi.BishopTaylor@ga.gov.au">Robbi.BishopTaylor@ga.gov.au</a> if you would like to be granted access to larger 120 gb RAM, 16 CPUs resources during the workshop!** 
+> * Additional Sandbox resources are provided for the purposes of this workshop for a period of six weeks
+> * After six weeks (30th November 2024), access will revert to the default provisions
 <br>
 
 ![](https://knowledge.dea.ga.gov.au/_images/sandbox_signup.jpg)
