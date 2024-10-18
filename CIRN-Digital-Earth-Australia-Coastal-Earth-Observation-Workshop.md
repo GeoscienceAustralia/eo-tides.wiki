@@ -43,6 +43,7 @@ https://knowledge.dea.ga.gov.au/guides/setup/Sandbox/sandbox/#register
 
 6. The `eo-tides` code and examples live on Github here (https://github.com/GeoscienceAustralia/eo-tides). Our first step is to get a copy of `eo-tides` inside the DEA Sandbox so we can run it interactively.
 The commands below will create a "clone" of the `eo-tides` repository, and then install `eo-tides` as a Python package so we can use it:
+
     Clone `eo-tides` into a new `CIRN/eo-tides/` directory:
     ```
     git clone https://github.com/GeoscienceAustralia/eo-tides.git CIRN/eo-tides
