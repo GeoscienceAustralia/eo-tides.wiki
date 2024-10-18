@@ -16,6 +16,8 @@ https://knowledge.dea.ga.gov.au/guides/setup/Sandbox/sandbox/#register
 
 # Getting started with `eo-tides`
 
+<img align="right" width="200" src="https://raw.githubusercontent.com/GeoscienceAustralia/eo-tides/refs/heads/main/docs/assets/eo-tides-logo-256.png" alt="eo-tides logo" style="margin-right: 40px;">
+
 [`eo-tides` is a new coastal remote sensing Python package](https://geoscienceaustralia.github.io/eo-tides/) that provides parallelized tools for integrating satellite Earth observation data with tide modelling. `eo-tides` combines advanced tide modelling functionality from the [`pyTMD`](https://pytmd.readthedocs.io/en/latest/) package with [`pandas`](https://pandas.pydata.org/docs/index.html), [`xarray`](https://docs.xarray.dev/en/stable/) and [`odc-geo`](https://odc-geo.readthedocs.io/en/latest/), providing a suite of flexible tools for efficient analysis of coastal and ocean Earth observation data – from regional, continental, to global scale.
 
 These tools can be applied to petabytes of freely available satellite data (e.g. from [Digital Earth Australia](https://knowledge.dea.ga.gov.au/) or [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/)) loaded via Open Data Cube's [`odc-stac`](https://odc-stac.readthedocs.io/en/latest/) or [`datacube`](https://opendatacube.readthedocs.io/en/latest/) packages, supporting coastal and ocean earth observation analysis for any time period or location globally.
