@@ -22,6 +22,8 @@ These tools can be applied to petabytes of freely available satellite data (e.g.
 
 Follow the instructions below to get started with `eo-tides` on the DEA Sandbox:
 
+## Setting up `eo-tides` on the DEA Sandbox
+
 1. Log into the DEA Sandbox (https://app.sandbox.dea.ga.gov.au/):
 
     ![image](https://github.com/user-attachments/assets/4301cf0e-f073-4ad9-a259-9dd0d151709b)
