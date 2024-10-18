@@ -14,7 +14,7 @@ https://knowledge.dea.ga.gov.au/guides/setup/Sandbox/sandbox/#register
 > * When you have finished using the DEA Sandbox, **please shut down your server** by clicking the `File` menu, then `Hub control panel` then `Stop my server`.
 <br>
 
-## Getting started with `eo-tides`
+# Getting started with `eo-tides`
 
 1. Log into the DEA Sandbox (https://app.sandbox.dea.ga.gov.au/):
 
@@ -86,7 +86,7 @@ The commands below will create a "clone" of the `eo-tides` repository, and then 
 > [!TIP]
 > If you ever get stuck, you can restart your Jupyter Notebook by running `Kernel > Restart Kernel and clear all outputs of all cells` at any time.
 
-## Modelling tides with `eo-tides`
+# Modelling tides with `eo-tides`
 
 1. **Important: the first step in an `eo-tides` analysis is to [download and set up tide models.](https://geoscienceaustralia.github.io/eo-tides/setup/)** We have set up the DEA Sandbox with some models for you, but we still need to tell `eo-tides` where these files are located. In the code cell below, update the code from `directory = "../../tests/data/tide_models/"` to:
     ```
