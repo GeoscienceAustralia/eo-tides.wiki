@@ -77,8 +77,13 @@ The commands below will create a "clone" of the `eo-tides` repository, and then 
     * `[*]:` means that the cell is currently running.
     * `[1]:` means that the cell has finished running and was the first cell run.
 
+4. By default, our Jupyter Notebook comes with outputs from the previous run included in the file. As a first step, we're going to **restart and clear our notebook** so we can start from fresh. Click `Kernel` in the file menu up the top-left, then click `Restart Kernel and clear all outputs of all cells`. This will restart the notebook and clear all our outputs.
+
+    ![image](https://github.com/user-attachments/assets/dd5606df-1414-4251-8770-86e9289f5184)
+
+
 > [!TIP]
-> If you ever get stuck, you can restart the entire Jupyter Notebook by going `Kernel > Restart Kernel and clear all outputs of all cells`. This will stop any running code and re-start the notebook for a fresh start.
+> If you ever get stuck, you can restart your Jupyter Notebook by running `Kernel > Restart Kernel and clear all outputs of all cells` at any time.
 
 ## Modelling tides with `eo-tides`
 
