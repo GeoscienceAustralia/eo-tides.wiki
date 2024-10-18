@@ -1,4 +1,4 @@
-# DEA Sandbox
+# Prior to the workshop: register for the DEA Sandbox
 
 We will be using the [Digital Earth Australia Sandbox](https://knowledge.dea.ga.gov.au/guides/setup/Sandbox/sandbox/) analysis environment for this workshop. The DEA Sandbox is an interactive Python-based coding environment with access to petabytes of satellite data across Australia and pre-installed scientific Python packages for EO analysis.
 
