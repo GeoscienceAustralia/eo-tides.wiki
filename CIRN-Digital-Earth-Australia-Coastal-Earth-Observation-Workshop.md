@@ -120,11 +120,19 @@ Combining satellite imagery with tide modelling can be a powerful approach for c
 
 Getting started:
 
-1. As in the previous example, to access our tide models we first need to update the code below from `directory = "../../tests/data/tide_models/"` to:
+1. In the file browser menu, double-click on `Satellite_data.ipynb` to launch our second Jupyter Notebook:
+   
+    ![image](https://github.com/user-attachments/assets/cf71065d-b02b-4a1c-a701-7cabc5196bac)
+
+4. Perform a `Kernel > Restart Kernel and clear all outputs of all cells` to to clear the notebook for a fresh start
+
+3. As in the previous example, to access our tide models we first need to update the code below from `directory = "../../tests/data/tide_models/"` to:
     ```
     directory = "/var/share/tide_models/"
     ```
 
 2. We've now set up the notebook ready to run. Follow along with the workshop presenter, running each cell one-by-one (using the "play" button or _shift-enter_) as instructed.
+
+# Tide statistics and biases in coastal EO imagery
 
 
