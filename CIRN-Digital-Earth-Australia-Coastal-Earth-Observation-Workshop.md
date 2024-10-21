@@ -190,3 +190,8 @@ Getting started:
     ![image](https://github.com/user-attachments/assets/65527eeb-183c-47bf-bd90-a9f94e90ef61)
 
 5. We've now set up the notebook ready to run. Follow along with the workshop presenter, running each cell one-by-one (using the "play" button or _shift-enter_) as instructed.
+
+6. Once you have finished running the notebook, you can download the `intertidal_map.tif` intertidal map classification we generated to your PC so that you can explore it in a GIS software like QGIS. Right-click on `intertidal_map.tif` in the file browser menu on the left of the DEA Sandbox, and click "Download":
+
+    ![image](https://github.com/user-attachments/assets/fc3defb0-f06b-45e5-a5ce-7722bfdbfdf8)
+
