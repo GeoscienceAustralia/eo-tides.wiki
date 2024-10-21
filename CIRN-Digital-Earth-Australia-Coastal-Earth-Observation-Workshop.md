@@ -1,4 +1,5 @@
-![](https://anu-wald.github.io/dea_course/images/logo.png)
+<img width="600" src="https://anu-wald.github.io/dea_course/images/logo.png">
+
 # CIRN Coastal Earth Observation Workshop
 ```
 Stephen Sagar - Assistant Director, Coastal & Aquatic Earth Observation Science  
