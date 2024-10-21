@@ -1,4 +1,4 @@
-<img width="600" src="https://anu-wald.github.io/dea_course/images/logo.png">
+![](https://raw.githubusercontent.com/GeoscienceAustralia/dea-notebooks/stable/Supplementary_data/dea_logo_wide.jpg)
 
 # CIRN Coastal Earth Observation Workshop
 ```
