@@ -131,15 +131,34 @@ Getting started:
    
     ![image](https://github.com/user-attachments/assets/cf71065d-b02b-4a1c-a701-7cabc5196bac)
 
-4. Perform a `Kernel > Restart Kernel and clear all outputs of all cells` to to clear the notebook for a fresh start
+2. Perform a `Kernel > Restart Kernel and clear all outputs of all cells` to to clear the notebook for a fresh start
 
-3. As in the previous example, to access our tide models we first need to update the code below from `directory = "../../tests/data/tide_models/"` to:
+3. As in the previous example, to access our tide models we first need to update the code under "Getting started" from `directory = "../../tests/data/tide_models/"` to:
     ```
     directory = "/var/share/tide_models/"
     ```
 
-2. We've now set up the notebook ready to run. Follow along with the workshop presenter, running each cell one-by-one (using the "play" button or _shift-enter_) as instructed.
+4. We've now set up the notebook ready to run. Follow along with the workshop presenter, running each cell one-by-one (using the "play" button or _shift-enter_) as instructed.
 
 ## Tide statistics and biases in coastal EO imagery
 
+Complex interactions between temporal tide dynamics and the regular mid-morning overpass timing of sun-synchronous sensors like Landsat or Sentinel-2 mean that satellites often does not observe the entire tidal cycle. 
+Biases in satellite coverage of the tidal cycle can mean that tidal extremes (e.g. the lowest or highest tides at a location) may either never be captured by satellites, or be over-represented in the satellite EO record. 
+Local tide dynamics can cause these biases to vary greatly both through time and spatially, making it challenging to consistently analyse and compare coastal processes consistently - particularly for large-scale regional or global analyses.
 
+To ensure that coastal EO analyses are not inadvertently affected by tide biases, it is important to compare how well the tides observed by satellites match the full range of tides at a location. This session will demonstrate how to use the [`tide_stats`](https://geoscienceaustralia.github.io/eo-tides/api/#eo_tides.stats..tide_stats) and  [`pixel_stats`](https://geoscienceaustralia.github.io/eo-tides/api/#eo_tides.stats.pixel_stats) functions from [`eo_tides.stats`](https://geoscienceaustralia.github.io/eo-tides/api/#eo_tides.stats) to **calculate local tide statistics and identify biases caused by interactions between tidal processes and satellite orbits.**
+
+Getting started:
+
+1. In the file browser menu, double-click on `Tide_statistics.ipynb` to launch our second Jupyter Notebook:
+   
+    ![image](https://github.com/user-attachments/assets/1efcf6f0-bc47-4758-9364-9bb8ee290066)
+
+2. Perform a `Kernel > Restart Kernel and clear all outputs of all cells` to to clear the notebook for a fresh start
+
+3. As in the previous example, to access our tide models we first need to update the code under "Getting started" from `directory = "../../tests/data/tide_models/"` to:
+    ```
+    directory = "/var/share/tide_models/"
+    ```
+
+4. We've now set up the notebook ready to run. Follow along with the workshop presenter, running each cell one-by-one (using the "play" button or _shift-enter_) as instructed.
