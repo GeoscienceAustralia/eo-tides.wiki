@@ -98,6 +98,13 @@ The commands below will create a "clone" of the `eo-tides` repository, and then 
 
 # Modelling tides with `eo-tides`
 
+This workshop session will demonstrate how to use the [`model_tides`](https://geoscienceaustralia.github.io/eo-tides/api/#eo_tides.model.model_tides) function from the [`eo_tides.model`](https://geoscienceaustralia.github.io/eo-tides/api/#eo_tides.model) module to **model tide heights at multiple coordinates or time steps, using one or multiple ocean tide models**. 
+The `model_tides` function supports tide modelling based on a wide range of ocean tide models using a single line of code, parallelising this modelling where possible and returning data in a standardised `pandas.Dataframe` format.
+The `model_tides` function can be used independently of Earth observation (EO) data, e.g. for any application where you need to generate a time series of tide heights.
+However, it also underpins the more complex EO-related functions demonstrated in [Combining tides with satellite data](https://geoscienceaustralia.github.io/eo-tides/notebooks/Satellite_data/).
+
+Getting started:
+
 1. **Important: the first step in an `eo-tides` analysis is to [download and set up tide models.](https://geoscienceaustralia.github.io/eo-tides/setup/)** We have set up the DEA Sandbox with some models for you, but we still need to tell `eo-tides` where these files are located. In the code cell below, update the code from `directory = "../../tests/data/tide_models/"` to:
     ```
     directory = "/var/share/tide_models/"
@@ -105,6 +112,19 @@ The commands below will create a "clone" of the `eo-tides` repository, and then 
 
     ![image](https://github.com/user-attachments/assets/fc16b699-0343-4de2-b179-3721a095b041)
 
-2. We've now set up the notebook ready to run. Follow along with the workshop presenter, running each cell one-by-one (using the "play" button or _shift-enter_).
+2. We've now set up the notebook ready to run. Follow along with the workshop presenter, running each cell one-by-one (using the "play" button or _shift-enter_) as instructed.
+
+# Combining tide modelling with free and open satellite imagery
+
+Combining satellite imagery with tide modelling can be a powerful approach for correcting coastal imagery and for better understanding coastal processes captured by EO data. This workshop session will demonstrate **how to integrate tide modelling with satellite Earth observation (EO) data** using the [`tag_tides`](https://geoscienceaustralia.github.io/eo-tides/api/#eo_tides.eo.tag_tides) and [`pixel_tides`](https://geoscienceaustralia.github.io/eo-tides/api/#eo_tides.eo.pixel_tides) functions from [`eo_tides.eo`](https://geoscienceaustralia.github.io/eo-tides/api/#eo_tides.eo). These functions allow you to model the height of the tide at the exact moment of satellite image acquisition, and analyse satellite EO data by tidal conditions - for example, filter your data to satellite imagery collected during specific tidal stages (e.g. low or high tide).
+
+Getting started:
+
+1. As in the previous example, to access our tide models we first need to update the code below from `directory = "../../tests/data/tide_models/"` to:
+    ```
+    directory = "/var/share/tide_models/"
+    ```
+
+2. We've now set up the notebook ready to run. Follow along with the workshop presenter, running each cell one-by-one (using the "play" button or _shift-enter_) as instructed.
 
 
