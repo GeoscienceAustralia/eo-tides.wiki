@@ -215,7 +215,10 @@ git clone https://github.com/GeoscienceAustralia/dea-intertidal.git CIRN/dea-int
 
 3. Choose a location on the interactive map (< 500 km2 recommended)
 
-4. Generate an intertidal DEM
+4. Follow the remainder of the notebook instructions to generate an intertidal DEM!
+
+![image](https://github.com/user-attachments/assets/2cf3f235-a160-4eab-9f6c-8a9291f5db54)
+
 
 
 
