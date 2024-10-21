@@ -1,4 +1,11 @@
-# Prior to the workshop: register for the DEA Sandbox
+![](https://anu-wald.github.io/dea_course/images/logo.png)
+# CIRN Coastal Earth Observation Workshop
+```
+Stephen Sagar, Assistant Director, Coastal & Aquatic Earth Observation Science  
+Robbi Bishop-Taylor, Coastal Earth Observation Scientist
+```
+
+## Prior to the workshop: register for the DEA Sandbox
 
 We will be using the [Digital Earth Australia Sandbox](https://knowledge.dea.ga.gov.au/guides/setup/Sandbox/sandbox/) analysis environment for this workshop. The DEA Sandbox is an interactive Python-based coding environment with access to petabytes of satellite data across Australia and pre-installed scientific Python packages for EO analysis.
 
@@ -14,7 +21,7 @@ https://knowledge.dea.ga.gov.au/guides/setup/Sandbox/sandbox/#register
 > * When you have finished using the DEA Sandbox, **please shut down your server** by clicking the `File` menu, then `Hub control panel` then `Stop my server`.
 <br>
 
-# Getting started with `eo-tides`
+## Getting started with `eo-tides`
 
 <img align="right" width="200" src="https://raw.githubusercontent.com/GeoscienceAustralia/eo-tides/refs/heads/main/docs/assets/eo-tides-logo-256.png" alt="eo-tides logo" style="margin-right: 40px;">
 
@@ -24,7 +31,7 @@ These tools can be applied to petabytes of freely available satellite data (e.g.
 
 Follow the instructions below to get started with `eo-tides` on the DEA Sandbox:
 
-## Setting up `eo-tides` on the DEA Sandbox
+### Setting up `eo-tides` on the DEA Sandbox
 
 1. Log into the DEA Sandbox (https://app.sandbox.dea.ga.gov.au/):
 
@@ -66,7 +73,7 @@ The commands below will create a "clone" of the `eo-tides` repository, and then 
     <br>
     <br>
 
-## Launching our first Jupyter Notebook
+### Launching our first Jupyter Notebook
 
 1. Using the file browser menu on the left, navigate to `CIRN > eo-tides > docs > notebooks`. You will see a list of "Jupyter Notebook" files:
 
@@ -96,7 +103,7 @@ The commands below will create a "clone" of the `eo-tides` repository, and then 
 > [!TIP]
 > If you ever get stuck, you can restart your Jupyter Notebook by running `Kernel > Restart Kernel and clear all outputs of all cells` at any time.
 
-# Modelling tides with `eo-tides`
+## Modelling tides with `eo-tides`
 
 This workshop session will demonstrate how to use the [`model_tides`](https://geoscienceaustralia.github.io/eo-tides/api/#eo_tides.model.model_tides) function from the [`eo_tides.model`](https://geoscienceaustralia.github.io/eo-tides/api/#eo_tides.model) module to **model tide heights at multiple coordinates or time steps, using one or multiple ocean tide models**. 
 The `model_tides` function supports tide modelling based on a wide range of ocean tide models using a single line of code, parallelising this modelling where possible and returning data in a standardised `pandas.Dataframe` format.
@@ -114,7 +121,7 @@ Getting started:
 
 2. We've now set up the notebook ready to run. Follow along with the workshop presenter, running each cell one-by-one (using the "play" button or _shift-enter_) as instructed.
 
-# Combining tide modelling with free and open satellite imagery
+## Combining tide modelling with free and open satellite imagery
 
 Combining satellite imagery with tide modelling can be a powerful approach for correcting coastal imagery and for better understanding coastal processes captured by EO data. This workshop session will demonstrate **how to integrate tide modelling with satellite Earth observation (EO) data** using the [`tag_tides`](https://geoscienceaustralia.github.io/eo-tides/api/#eo_tides.eo.tag_tides) and [`pixel_tides`](https://geoscienceaustralia.github.io/eo-tides/api/#eo_tides.eo.pixel_tides) functions from [`eo_tides.eo`](https://geoscienceaustralia.github.io/eo-tides/api/#eo_tides.eo). These functions allow you to model the height of the tide at the exact moment of satellite image acquisition, and analyse satellite EO data by tidal conditions - for example, filter your data to satellite imagery collected during specific tidal stages (e.g. low or high tide).
 
@@ -133,6 +140,6 @@ Getting started:
 
 2. We've now set up the notebook ready to run. Follow along with the workshop presenter, running each cell one-by-one (using the "play" button or _shift-enter_) as instructed.
 
-# Tide statistics and biases in coastal EO imagery
+## Tide statistics and biases in coastal EO imagery
 
 
