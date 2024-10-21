@@ -1,8 +1,8 @@
 ![](https://anu-wald.github.io/dea_course/images/logo.png)
 # CIRN Coastal Earth Observation Workshop
 ```
-Stephen Sagar, Assistant Director, Coastal & Aquatic Earth Observation Science  
-Robbi Bishop-Taylor, Coastal Earth Observation Scientist
+Stephen Sagar - Assistant Director, Coastal & Aquatic Earth Observation Science  
+Robbi Bishop-Taylor - Coastal Earth Observation Scientist
 ```
 
 ## Prior to the workshop: register for the DEA Sandbox
