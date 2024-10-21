@@ -195,9 +195,27 @@ Getting started:
 
     ![image](https://github.com/user-attachments/assets/fc3defb0-f06b-45e5-a5ce-7722bfdbfdf8)
 
+> [!TIP]
+> If you would like to try running this or any other Jupyter Notebook outside of Australia, you can find global-coverage EOT20 tide model data at the following location:
+```
+directory = "/var/share/tide_models/global/"
+```
+<br>
+
+
+
 ## Possible extension: DEA Intertidal intertidal DEM generation
 
+1. Clone DEA Intertidal repo:
 ```
 git clone https://github.com/GeoscienceAustralia/dea-intertidal.git CIRN/dea-intertidal
 ```
+
+2. Launch and run `CIRN/dea-intertidal/notebooks/Intertidal_elevation_stac.ipynb` Jupyter Notebook
+
+3. Choose a location on the interactive map (< 500 km2 recommended)
+
+4. Generate an intertidal DEM
+
+
 
