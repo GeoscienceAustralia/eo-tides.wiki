@@ -134,7 +134,7 @@ Getting started:
    
     ![image](https://github.com/user-attachments/assets/cf71065d-b02b-4a1c-a701-7cabc5196bac)
 
-2. Perform a `Kernel > Restart Kernel and clear all outputs of all cells` to to clear the notebook for a fresh start
+2. Perform a `Kernel > Restart Kernel and clear all outputs of all cells` to clear the notebook for a fresh start
 
 3. As in the previous example, to access our tide models we first need to update the code under "Getting started" from `directory = "../../tests/data/tide_models/"` to:
     ```
@@ -153,11 +153,11 @@ To ensure that coastal EO analyses are not inadvertently affected by tide biases
 
 Getting started:
 
-1. In the file browser menu, double-click on `Tide_statistics.ipynb` to launch our second Jupyter Notebook:
+1. In the file browser menu, double-click on `Tide_statistics.ipynb` to launch our third Jupyter Notebook:
    
     ![image](https://github.com/user-attachments/assets/1efcf6f0-bc47-4758-9364-9bb8ee290066)
 
-2. Perform a `Kernel > Restart Kernel and clear all outputs of all cells` to to clear the notebook for a fresh start
+2. Perform a `Kernel > Restart Kernel and clear all outputs of all cells` to clear the notebook for a fresh start
 
 3. As in the previous example, to access our tide models we first need to update the code under "Getting started" from `directory = "../../tests/data/tide_models/"` to:
     ```
@@ -165,3 +165,28 @@ Getting started:
     ```
 
 4. We've now set up the notebook ready to run. Follow along with the workshop presenter, running each cell one-by-one (using the "play" button or _shift-enter_) as instructed.
+
+## Putting it all together: Intertidal mapping case study
+
+The intertidal zone (i.e. the land along the coast that is periodically inundated by the tide) support important ecological habitats (e.g. sandy beaches and shores, tidal flats and rocky shores and reefs), and provide many valuable benefits such as storm surge protection, carbon storage and natural resources for recreational and commercial use. However, intertidal zones are faced with increasing threats from coastal erosion, land reclamation (e.g. port construction), and sea level rise. Accurate mapping data describing the spatial extents of the intertidal zone are essential for managing these environments, and predicting when and where these threats will have the greatest impact. However, the intertidal zone is challenging and expensive to map at large scale using intensive manual survey methods - particularly across large coastal regions.
+
+Freely available satellite EO data provides a powerful and cost-effective tool for mapping the intertidal zone at regional, national scale or global scale. This session will **demonstrate a simple intertidal mapping workflow that combines free and open Landsat satellite data with tide modelling from `eo-tides`.** This workflow can be adapted to explore different tidal conditions, study areas or sensors.
+
+Getting started:
+
+1. In the file browser menu, double-click on `Case_study_intertidal.ipynb` to launch our fourth Jupyter Notebook:
+   
+    ![image](https://github.com/user-attachments/assets/e42f79c6-ad1e-4cd8-9752-c5999e74e3b9)
+
+2. Perform a `Kernel > Restart Kernel and clear all outputs of all cells` to clear the notebook for a fresh start
+
+3. As in the previous example, to access our tide models we first need to update the code under "Getting started" from `directory = "../../tests/data/tide_models/"` to:
+    ```
+    directory = "/var/share/tide_models/"
+    ```
+
+4. In this more complex case study example, we also have some additional configurable parameters under **Analysis parameters**. **However, don't change these parameters on your first run** - we can return and change them once we have finished running the notebook from start to finish!
+
+    ![image](https://github.com/user-attachments/assets/65527eeb-183c-47bf-bd90-a9f94e90ef61)
+
+5. We've now set up the notebook ready to run. Follow along with the workshop presenter, running each cell one-by-one (using the "play" button or _shift-enter_) as instructed.
