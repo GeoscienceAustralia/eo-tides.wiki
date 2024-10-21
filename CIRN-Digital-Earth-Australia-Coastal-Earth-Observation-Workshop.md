@@ -195,3 +195,9 @@ Getting started:
 
     ![image](https://github.com/user-attachments/assets/fc3defb0-f06b-45e5-a5ce-7722bfdbfdf8)
 
+## Possible extension: DEA Intertidal intertidal DEM generation
+
+```
+git clone https://github.com/GeoscienceAustralia/dea-intertidal.git CIRN/dea-intertidal
+```
+
