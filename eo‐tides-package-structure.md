@@ -1,9 +1,11 @@
+The diagram below shows `eo-tides`' main functions and how they relate to each other. For example, the `model_tides` function uses external tide model data and the `pyTMD` Python package to model tides, while `pixel_tides` combines those modelled tides with external satellite data:
+
 ```mermaid
 flowchart LR
     
     SD[("Satellite data")] --> PT 
     TMD[("Tide model data")] --> MT
-    PD("<a href="https://pytmd.readthedocs.io/en/latest/getting_started/Overview.html">PyTMD</a>") --> MT
+    PD("<a href="https://pytmd.readthedocs.io/en/latest/getting_started/Overview.html">pyTMD</a>") --> MT
     
     SD --> TT
 
